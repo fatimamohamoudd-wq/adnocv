@@ -1,0 +1,105 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9edf2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.container {
+    width: 750px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 15px;
+    background-color: #f1f4f8;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 22px;
+}
+
+section h2 {
+    color: #17365d;
+    border-bottom: 2px solid #17365d;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+section h3 {
+    color: #444;
+    margin-bottom: 5px;
+}
+
+section p {
+    font-size: 14px;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #17365d;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
